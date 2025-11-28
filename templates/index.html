@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My FastAPI App</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f9;
+        }
+
+        /* Header */
+        header {
+            background: #4a90e2;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Layout with Left Content + Right Form */
+        .main-layout {
+            display: flex;
+            justify-content: space-between;
+            padding: 40px;
+        }
+
+        /* Left Box */
+        .left-box {
+            width: 60%;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Registration Form (Right Side) */
+        .register-box {
+            width: 35%;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+
+        .register-box h2 {
+            margin-bottom: 20px;
+            color: #4a90e2;
+        }
+
+        .register-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+        }
+
+        .register-box button {
+            width: 100%;
+            padding: 12px;
+            background: #4a90e2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .register-box button:hover {
+            background: #3b7ac2;
+        }
+
+        /* Footer */
+        footer {
+            background: #4a90e2;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+        }
+		
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>My FastAPI App</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/docs">API Docs</a>
+            <a href="/redoc">Redoc</a>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <div class="main-layout">
+
+        <!-- Left Content -->
+        <div class="left-box">
+            <h1>Welcome to My FastAPI Application</h1>
+
+            <div class="card">
+                <p>This is an example of a custom homepage with a beautiful header, footer and navigation bar.</p>
+                <p>You can now build your app features easily!</p>
+            </div>
+        </div>
+
+        <!-- Right Registration Form -->
+        <div class="register-box">
+            <h2>User Registration</h2>
+            <form method="POST" action="/register">
+                <input type="text" name="username" placeholder="Enter username" required>
+                <input type="email" name="email" placeholder="Enter email" required>
+                <input type="password" name="password" placeholder="Enter password" required>
+
+                <button type="submit">Register</button>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 My FastAPI App. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
